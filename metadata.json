@@ -1,0 +1,6 @@
+{
+  "name": "Birk & Lind",
+  "description": "Independent architectural, daylighting, and spatial design practice in Copenhagen and Zurich.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
